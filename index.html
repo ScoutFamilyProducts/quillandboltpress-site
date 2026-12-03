@@ -80,6 +80,22 @@ section.block{padding:80px 0}
 .excerpt .more{margin-top:28px;font-family:"Source Sans 3",sans-serif;font-size:16px;color:var(--muted);font-style:italic}
 @media (max-width:760px){.excerpt .page{font-size:19px}}
 
+
+/* readers list signup (MailerLite embed, restyled) */
+.signup{background:var(--paper)}
+.signup .box{max-width:620px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:36px 32px;text-align:center}
+.signup .box p.lead{color:var(--muted);margin:12px auto 6px;max-width:480px}
+.signup .fine{font-size:13px;color:var(--muted);margin-top:10px}
+.signup .ml-embedded{min-height:120px}
+.signup .ml-form-embedContainer,.signup .ml-form-embedWrapper{background:transparent !important;border:0 !important;box-shadow:none !important;max-width:100% !important;width:100% !important;margin:0 !important}
+.signup .ml-form-embedBody{padding:8px 0 0 !important}
+.signup .ml-form-embedContent{display:none !important}
+.signup .ml-form-embedWrapper input[type=email],.signup .ml-form-embedWrapper input[type=text]{font-family:"Source Sans 3",sans-serif !important;font-size:17px !important;padding:12px 16px !important;border:1.5px solid var(--line) !important;border-radius:999px !important;background:#fff !important;color:#1b2333 !important}
+.signup .ml-form-embedSubmit button{background:var(--gold) !important;border:0 !important;border-radius:999px !important;font-family:"Source Sans 3",sans-serif !important;font-weight:700 !important;font-size:16px !important;letter-spacing:.03em !important;padding:12px 26px !important;color:#fff !important}
+.signup .ml-form-embedSubmit button:hover{background:var(--navy) !important}
+.signup .ml-form-recaptcha{display:flex !important;justify-content:center !important}
+.signup .ml-form-successBody h4,.signup .ml-form-successBody p{color:var(--ink) !important;font-family:"Source Sans 3",sans-serif !important}
+
 footer{background:var(--navy-deep);color:#aeb8c8;padding:44px 0;font-size:15px;text-align:center}
 footer a{color:var(--gold-soft);text-decoration:none}
 footer .links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:14px;font-weight:600}
@@ -96,6 +112,15 @@ footer .links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin
   section.block{padding:60px 0}
 }
 </style>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2844780');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 
@@ -117,6 +142,7 @@ footer .links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin
       <li><a href="#books">Books</a></li>
       <li><a href="#excerpt">Excerpt</a></li>
       <li><a href="#author">Author</a></li>
+      <li><a href="#signup">Updates</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -232,7 +258,20 @@ actually bear.</p>
 <p>To explain why the question never left me, I have to start with the
 radios.</p>
 
-        <p class="more">Continued in Never Disconnected?, coming to Amazon in paperback and Kindle this December.</p>
+        <p class="more">Continued in Never Disconnected?, coming to Amazon in paperback and Kindle this December. <a href="#signup">Join the readers list</a> to hear the day it’s out.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block signup" id="signup">
+    <div class="wrap">
+      <div class="box">
+        <div class="eyebrow">The readers list</div>
+        <h2>Hear first when new books arrive</h2>
+        <p class="lead">One short email when a new book comes out, plus the occasional note from the writing desk. Nothing more.</p>
+        <div class="ml-embedded" data-form="Y7jL7K"></div>
+        <p class="ml-fallback" hidden style="margin:18px 0 0"><a class="btn" href="mailto:hello@quillandboltpress.com?subject=Add%20me%20to%20the%20readers%20list">Email me to join</a></p>
+        <p class="fine">You’ll get one email to confirm. Unsubscribe anytime.</p>
       </div>
     </div>
   </section>
@@ -273,9 +312,12 @@ radios.</p>
 
 <footer>
   <div class="wrap">
-    <div class="links"><a href="#books">Books</a><a href="#author">Author</a><a href="mailto:hello@quillandboltpress.com">Email</a><a href="https://www.facebook.com/BGowinAuthor" rel="noopener">Facebook</a></div>
+    <div class="links"><a href="#books">Books</a><a href="#author">Author</a><a href="#signup">Updates</a><a href="mailto:hello@quillandboltpress.com">Email</a><a href="https://www.facebook.com/BGowinAuthor" rel="noopener">Facebook</a></div>
     <div>© 2026 B. Gowin · Quill &amp; Bolt Press, an imprint of Scout Family Products LLC, Oregon</div>
   </div>
 </footer>
+<script>
+  setTimeout(function(){var e=document.querySelector('#signup .ml-embedded');if(e&&!e.children.length){e.style.minHeight='0';var f=document.querySelector('#signup .ml-fallback');if(f)f.hidden=false;}},6000);
+</script>
 </body>
 </html>
